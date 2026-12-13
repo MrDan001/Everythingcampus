@@ -1,18 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type FormEvent } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useEffect, useState, type FormEvent } from "react";
+import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, GraduationCap } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 export default function LoginPage() {
   const router = useRouter();
-  const params = useSearchParams();
   const [email,setEmail]=useState("");
   const [password,setPassword]=useState("");
   const [busy,setBusy]=useState(false);
-  const [error,setError]=useState(params.get("error")==="confirmation"?"That confirmation link could not be completed. Please try registering again or contact support.":"");
+  const [error,setError]=useState("");
+  useEffect(()=>{ if (new URLSearchParams(window.location.search).get("error")==="confirmation") setError("That confirmation link could not be completed. Please try registering again or contact support."); },[]);
 
   async function handleSubmit(event:FormEvent<HTMLFormElement>) {
     event.preventDefault(); setBusy(true); setError("");
