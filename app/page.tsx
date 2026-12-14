@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Car, Clock3, GraduationCap, Heart, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, Store, Zap } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Car, Clock3, GraduationCap, Heart, Home as HomeIcon, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, Store, Zap } from "lucide-react";
 
 const categories = [
   { icon: ShoppingCart, name: "Buy & sell", tone: "mint" },
