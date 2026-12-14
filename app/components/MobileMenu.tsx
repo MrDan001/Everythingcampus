@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 export default function MobileMenu(){
   const [open,setOpen]=useState(false);
@@ -19,7 +19,7 @@ export default function MobileMenu(){
         <Link href="/explore#services" onClick={()=>setOpen(false)}>Student services</Link>
         <Link href="/safety" onClick={()=>setOpen(false)}>Safety</Link>
         <Link href="/help" onClick={()=>setOpen(false)}>Help centre</Link>
-        <div className="ec-mobile-menu-actions"><Link href="/login" onClick={()=>setOpen(false)}>Log in</Link><Link className="ec-mobile-menu-join" href="/register" onClick={()=>setOpen(false)}>Join campus <ArrowUpRight size={15}/></Link></div>
+        <div className="ec-mobile-menu-actions"><Link href="/login" onClick={()=>setOpen(false)}>Log in</Link><Link className="ec-mobile-menu-join" href="/register" onClick={()=>setOpen(false)}>Join campus</Link></div>
       </nav>
     </div>}
   </>;
