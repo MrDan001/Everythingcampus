@@ -325,3 +325,66 @@
  .explore-grid{padding:15px 18px 45px;grid-template-columns:1fr 1fr;gap:9px}
  .explore-callout{width:auto;margin:0 18px 45px;padding:18px;gap:12px;align-items:flex-start;flex-direction:column}
 }
+
+
+/* Make Explore header use the exact left / centre / right rhythm of homepage */
+.explore-page>.explore-header{
+  box-sizing:border-box;
+  width:100%;
+  max-width:1440px;
+  height:76px;
+  margin:0 auto;
+  padding:0 4.2%;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  background:#fbf7ee;
+  border:0;
+  border-bottom:1px solid #eee9dd;
+}
+.explore-page>.explore-header>.ec-brand{
+  margin:0 auto 0 0 !important;
+  padding:0;
+  flex:0 0 auto;
+  justify-content:flex-start;
+  text-align:left;
+  order:0;
+}
+.explore-page>.explore-header>.explore-desktop-nav{
+  flex:0 1 auto;
+  margin:0 auto;
+  justify-content:center;
+  gap:31px;
+  order:1;
+}
+.explore-page>.explore-header>.explore-header-actions{
+  flex:0 0 auto;
+  margin:0 0 0 auto;
+  order:2;
+  justify-content:flex-end;
+}
+.explore-page>.explore-header .ec-brand-mark{flex:0 0 42px}
+@media(max-width:900px) and (min-width:651px){
+ .explore-page>.explore-header{padding:0 3%;gap:14px}
+ .explore-page>.explore-header>.explore-desktop-nav{gap:17px}
+ .explore-page>.explore-header>.explore-desktop-nav a{font-size:11px}
+ .explore-page>.explore-header .explore-login,
+ .explore-page>.explore-header .explore-join{padding:9px 12px}
+}
+@media(max-width:650px){
+ .explore-page>.explore-header{
+   height:76px;
+   padding:0 4.2%;
+   justify-content:space-between;
+ }
+ .explore-page>.explore-header>.ec-brand{
+   margin:0 auto 0 0 !important;
+   flex:0 0 auto;
+ }
+ .explore-page>.explore-header>.explore-header-actions{
+   margin:0 0 0 auto;
+   flex:0 0 auto;
+ }
+}
