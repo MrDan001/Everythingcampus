@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, FileCheck2, GraduationCap, ShieldCheck, UploadCloud } from "lucide-react";
+import { FileCheck2, GraduationCap, ShieldCheck, UploadCloud } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 type Institution = { id:string; name:string };
@@ -67,7 +67,7 @@ export default function VerificationPage() {
   return <main className="auth-shell">
     <Link href="/" className="brand"><span className="brand-mark"><GraduationCap/></span><span>everything<span className="brand-accent">campus</span></span></Link>
     <section className="auth-card verification-card">
-      <Link href="/app" className="back-link"><ArrowLeft size={14}/> Dashboard</Link>
+      <Link href="/app" className="back-link ec-text-button">Dashboard</Link>
       <div className="eyebrow"><ShieldCheck size={14}/> STUDENT VERIFICATION</div>
       <h1>Confirm your campus.</h1>
       <p className="auth-muted">Submit proof that you're currently a student. Your document is stored privately and only used for verification.</p>
