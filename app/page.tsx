@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookOpen, Bell, BriefcaseBusiness, Car, Clock3, GraduationCap, Heart, Home as HomeIcon, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, UserRound, Grid2X2, Store, Zap } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Car, Clock3, GraduationCap, Heart, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, Store, Zap } from "lucide-react";
 
 const categories = [
   { icon: ShoppingCart, name: "Buy & sell", tone: "mint" },
@@ -79,6 +79,5 @@ export default function Home() {
 
     <footer className="ec-footer" id="about"><div className="ec-footer-top"><div><Link href="/" className="ec-brand ec-footer-brand"><span className="ec-brand-mark"><GraduationCap size={27}/></span><span>Everything<br/>Campus</span></Link><p>Your campus. Everything you need.</p></div><div><strong>Explore</strong><Link href="/explore">Marketplace</Link><a href="#errands">Errands</a><a href="#services">Services</a><a href="#categories">Categories</a></div><div><strong>Everything Campus</strong><a href="#earn">Earn on campus</a><Link href="/help">How it works</Link><Link href="/safety">Safety</Link><Link href="/contact">Contact</Link></div><div><strong>Your account</strong><Link href="/register">Join campus</Link><Link href="/login">Log in</Link><Link href="/help">Help centre</Link></div></div><div className="ec-footer-bottom"><span>© {new Date().getFullYear()} Everything Campus. All rights reserved.</span><span>Made for campus communities.</span></div></footer>
 
-    <nav className="ec-bottom-nav" aria-label="Mobile navigation"><Link className="selected" href="/"><HomeIcon/><span>Home</span></Link><Link href="/explore"><Grid2X2/><span>Explore</span></Link><Link className="ec-post" href="/register"><Plus/><span>Post</span></Link><Link href="/login"><Bell/><span>Alerts</span></Link><Link href="/login"><UserRound/><span>Account</span></Link></nav>
   </main>;
 }
