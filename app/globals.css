@@ -242,3 +242,33 @@
   .ec-campus-home .ec-float-card b{font-size:10px}
   .ec-campus-home .ec-float-card small{font-size:8px}
 }
+
+
+/* Shared functional mobile navigation */
+.ec-mobile-menu-backdrop{position:fixed;inset:0;z-index:200;background:rgba(9,24,16,.42);backdrop-filter:blur(3px);display:flex;justify-content:flex-end}
+.ec-mobile-menu-panel{width:min(88vw,370px);height:100%;background:#fbf8f0;padding:24px 22px;display:flex;flex-direction:column;gap:0;box-shadow:-15px 0 45px rgba(8,30,18,.2);animation:ec-menu-in .2s ease-out}
+@keyframes ec-menu-in{from{transform:translateX(24px);opacity:.7}to{transform:translateX(0);opacity:1}}
+.ec-mobile-menu-head{display:flex;align-items:center;justify-content:space-between;padding:8px 0 22px;margin-bottom:10px;border-bottom:1px solid #e4e6db;color:#153d29;font-family:Georgia,serif;font-size:19px}
+.ec-mobile-menu-head button{border:0;background:#e9efe3;color:#164c32;width:38px;height:38px;border-radius:12px;display:grid;place-items:center}
+.ec-mobile-menu-panel>a{padding:17px 4px;border-bottom:1px solid #e8e8df;color:#20372a;font-size:15px;font-weight:700}
+.ec-mobile-menu-actions{display:flex;gap:10px;margin-top:auto;padding-top:20px}
+.ec-mobile-menu-actions>a{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid #145536;border-radius:30px;padding:13px 10px;color:#145536;font-size:13px;font-weight:800}
+.ec-mobile-menu-actions>.ec-mobile-menu-join{background:#145536;color:white}
+.ec-home .ec-mobile-menu-backdrop .ec-mobile-menu-panel{position:relative}
+.explore-header-actions{display:flex;align-items:center;gap:12px}
+.explore-header .ec-menu{display:none}
+.explore-footer{margin-top:56px}
+.explore-page{min-height:100vh;display:flex;flex-direction:column}
+.explore-page>.explore-footer{margin-top:auto}
+@media(max-width:650px){
+ .ec-home .ec-mobile-menu-backdrop{z-index:200}
+ .explore-header-actions>.button{display:none}
+ .explore-header .ec-menu{display:grid}
+ .explore-footer{margin-top:40px}
+ .explore-page .ec-footer{padding:30px 20px 18px}
+ .explore-page .ec-footer-top{grid-template-columns:1fr 1fr;gap:25px 16px;padding-bottom:22px}
+ .explore-page .ec-footer-top>div:first-child{grid-column:1/-1}
+ .explore-page .ec-footer-top>div:not(:first-child){font-size:10px}
+ .explore-page .ec-footer-bottom{font-size:9px;gap:12px;line-height:1.4}
+ .explore-page .ec-footer-bottom span:last-child{text-align:right}
+}
