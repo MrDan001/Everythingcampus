@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { ArrowRight, GraduationCap, ShieldCheck } from "lucide-react";
+import { ArrowRight, GraduationCap, ShieldCheck, Home, Grid2X2, Plus, Bell, UserRound } from "lucide-react";
 
 export default async function AppHomePage() {
   const supabase = await createClient();
@@ -32,6 +32,13 @@ export default async function AppHomePage() {
         <form action="/auth/signout" method="post"><button className="button button-outline auth-submit" type="submit">Log out</button></form>
       </section>
       <small className="auth-footer">© 2026 Everything Campus · Built for student life</small>
+      <nav className="ec-dashboard-bottom-nav" aria-label="Student dashboard navigation">
+        <Link className="selected" href="/app"><Home/><span>Home</span></Link>
+        <Link href="/explore"><Grid2X2/><span>Explore</span></Link>
+        <Link className="ec-dashboard-post" href="/register"><Plus/><span>Post</span></Link>
+        <Link href="/app/notifications"><Bell/><span>Alerts</span></Link>
+        <Link href="/app/profile"><UserRound/><span>Account</span></Link>
+      </nav>
     </main>
   );
 }
