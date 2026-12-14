@@ -547,3 +547,14 @@
  .ec-footer .ec-footer-top{column-gap:13px !important}
  .ec-footer .ec-footer-top>div>a:not(.ec-brand){font-size:11px !important}
 }
+
+
+/* Consistent button treatment for links that previously relied on arrow cues */
+.ec-text-button{display:inline-flex!important;align-items:center;justify-content:center;width:fit-content;min-height:40px;box-sizing:border-box;padding:10px 17px!important;border:1px solid #145b39;border-radius:999px;background:#145b39;color:#fff!important;font-size:12px!important;font-weight:800!important;line-height:1.2!important;text-decoration:none!important;opacity:1!important;transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.ec-text-button:hover{background:#0e422b;border-color:#0e422b;color:#fff!important;text-decoration:none!important;transform:translateY(-1px)}
+.ec-campus-section-head>.ec-text-button{flex-shrink:0;margin-top:8px}
+.ec-errand-card>.ec-text-button{margin-top:14px}
+.ec-info-content .ec-text-button{color:#fff!important;text-decoration:none!important}
+.ec-info-back.ec-text-button,.back-link.ec-text-button{margin:0 0 22px;color:#fff!important}
+.explore-card .ec-text-button{margin-top:15px}
+@media(max-width:650px){.ec-text-button{min-height:37px;padding:9px 14px!important;font-size:11px!important}.ec-campus-section-head>.ec-text-button{margin-top:12px}}
