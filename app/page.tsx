@@ -51,7 +51,6 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="ec-campus-pills"><div><Store/><span><b>Marketplace</b><small>Shop student listings</small></span></div><div><BriefcaseBusiness/><span><b>Campus errands</b><small>Get things done</small></span></div><div><GraduationCap/><span><b>Student services</b><small>Discover skills</small></span></div><div><ShieldCheck/><span><b>Campus community</b><small>Connect with students</small></span></div></section>
 
     <section className="ec-campus-section ec-campus-categories" id="categories">
       <div className="ec-campus-section-head"><div><span className="ec-overline">FIND YOUR WAY AROUND</span><h2>What are you looking for?</h2><p>Explore the things students need, offer and do every day.</p></div><Link href="/explore">All categories <ArrowRight size={16}/></Link></div>
