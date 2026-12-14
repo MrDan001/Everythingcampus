@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ArrowRight, GraduationCap, ShieldCheck } from "lucide-react";
+import { GraduationCap, ShieldCheck } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 type Institution = { id: string; name: string; short_name: string | null; city: string; state: string };
@@ -50,7 +50,7 @@ export default function RegisterPage() {
   return <main className="auth-shell">
     <Link href="/" className="brand"><span className="brand-mark"><GraduationCap/></span><span>everything<span className="brand-accent">campus</span></span></Link>
     <section className="auth-card">
-      <Link href="/" className="back-link"><ArrowLeft size={14}/> Back home</Link>
+      <Link href="/" className="back-link ec-text-button">Back home</Link>
       <div className="eyebrow">YOUR CAMPUS COMMUNITY STARTS HERE</div>
       <h1>Create your account</h1>
       <p className="auth-muted">Join students getting things done and earning from their skills.</p>
@@ -65,7 +65,7 @@ export default function RegisterPage() {
         </div>
         {error && <p className="form-error" role="alert">{error}</p>}
         {message && <p className="form-success" role="status">{message}</p>}
-        <button className="button button-primary auth-submit" type="submit" disabled={busy}>{busy?"Creating account…":"Create account"} <ArrowRight size={16}/></button>
+        <button className="button button-primary auth-submit" type="submit" disabled={busy}>{busy?"Creating account…":"Create account"} </button>
         <p className="auth-legal"><ShieldCheck size={14}/> Student verification is required before accessing campus opportunities.</p>
       </form>
       <p className="auth-switch">Already have an account? <Link href="/login">Log in</Link></p>
