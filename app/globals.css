@@ -388,3 +388,35 @@
    flex:0 0 auto;
  }
 }
+
+
+/* Mobile navigation drawer occupies 60% of viewport width */
+@media(max-width:650px){
+ .ec-mobile-menu-backdrop{
+   justify-content:flex-end;
+ }
+ .ec-mobile-menu-panel{
+   width:60vw;
+   max-width:60vw;
+   min-width:0;
+   padding:22px 16px;
+ }
+ .ec-mobile-menu-head{
+   font-size:16px;
+   gap:8px;
+ }
+ .ec-mobile-menu-panel>a{
+   font-size:13px;
+   padding:15px 2px;
+ }
+ .ec-mobile-menu-actions{
+   flex-direction:column;
+   gap:9px;
+ }
+ .ec-mobile-menu-actions>a{
+   width:100%;
+   box-sizing:border-box;
+   font-size:12px;
+   padding:12px 8px;
+ }
+}
