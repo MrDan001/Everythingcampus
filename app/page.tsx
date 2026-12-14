@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MobileMenu from "./components/MobileMenu";
 import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Car, Clock3, GraduationCap, Heart, Home as HomeIcon, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, Store, Zap } from "lucide-react";
 
 const categories = [
@@ -35,7 +36,7 @@ export default function Home() {
     <header className="ec-header">
       <Link href="/" className="ec-brand"><span className="ec-brand-mark"><GraduationCap size={27}/></span><span>Everything<br/>Campus</span></Link>
       <nav className="ec-nav"><a className="active" href="#">Home</a><Link href="/explore">Explore</Link><a href="#errands">Errands</a><a href="#services">Services</a><a href="#earn">Earn</a></nav>
-      <div className="ec-header-actions"><Link href="/login" className="ec-login">Log in</Link><Link href="/register" className="ec-signup">Join campus <ArrowUpRight size={14}/></Link><button className="ec-menu" aria-label="Open menu"><Menu size={23}/></button></div>
+      <div className="ec-header-actions"><Link href="/login" className="ec-login">Log in</Link><Link href="/register" className="ec-signup">Join campus <ArrowUpRight size={14}/></Link><MobileMenu/></div>
     </header>
 
     <section className="ec-campus-hero">
