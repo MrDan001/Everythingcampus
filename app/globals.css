@@ -279,8 +279,6 @@
 .explore-header{height:78px;max-width:1440px;margin:0 auto;padding:0 5.2%;display:flex;align-items:center;justify-content:space-between;background:#fbf8f0;border-bottom:1px solid #e9e8dc;gap:28px}
 .explore-header .ec-brand{display:flex;align-items:center;gap:10px;flex-shrink:0;font-family:Georgia,serif;font-size:21px;font-weight:700;line-height:.9;letter-spacing:-.6px;color:#101b16}
 .explore-header .ec-brand-mark{width:42px;height:42px;display:grid;place-items:center;color:#064b2d;background:transparent;font-size:28px}
-.explore-header .ec-cap-mark{font-family:Arial,sans-serif;font-size:0}
-.explore-header .ec-cap-mark:before{content:"";display:block;width:29px;height:19px;border:3px solid #064b2d;border-radius:50% 50% 5px 5px;transform:perspective(20px) rotateX(10deg)}
 .explore-desktop-nav{display:flex;align-items:center;gap:clamp(18px,2.5vw,34px);margin-left:auto;margin-right:auto}
 .explore-desktop-nav a{font-size:12px;font-weight:700;color:#445348;padding:30px 0;position:relative;white-space:nowrap}
 .explore-desktop-nav a:hover,.explore-desktop-nav a.active{color:#064b2d}
