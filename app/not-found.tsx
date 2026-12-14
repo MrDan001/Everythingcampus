@@ -1,3 +1,3 @@
 import Link from "next/link";
-import { ArrowLeft, GraduationCap } from "lucide-react";
-export default function NotFound(){return <main className="not-found"><Link href="/" className="brand"><span className="brand-mark"><GraduationCap/></span>everything<span className="brand-accent">campus</span></Link><div className="not-found-code">404</div><h1>Looks like this page missed class.</h1><p>The page you're looking for doesn't exist or may have moved.</p><Link href="/" className="button button-primary"><ArrowLeft size={16}/> Back to homepage</Link></main>}
+import { GraduationCap } from "lucide-react";
+export default function NotFound(){return <main className="not-found"><Link href="/" className="brand"><span className="brand-mark"><GraduationCap/></span>everything<span className="brand-accent">campus</span></Link><div className="not-found-code">404</div><h1>Looks like this page missed class.</h1><p>The page you're looking for doesn't exist or may have moved.</p><Link href="/" className="button button-primary">Back to homepage</Link></main>}
