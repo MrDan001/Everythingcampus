@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { ArrowRight, GraduationCap, ShieldCheck, Home, Grid2X2, Plus, Bell, UserRound } from "lucide-react";
+import { GraduationCap, ShieldCheck, Home, Grid2X2, Plus, Bell, UserRound } from "lucide-react";
 
 export default async function AppHomePage() {
   const supabase = await createClient();
@@ -28,7 +28,7 @@ export default async function AppHomePage() {
           <div className="role-option"><strong>How you use EC</strong><small>{profile?.preferred_mode ?? "both"}</small></div>
         </div>
         <p className="auth-legal"><ShieldCheck size={14}/> Verification documents remain private and are only used for student review.</p>
-        <Link href="/app/verification" className="button button-primary auth-submit">Continue to verification <ArrowRight size={16}/></Link>
+        <Link href="/app/verification" className="button button-primary auth-submit">Continue to verification</Link>
         <form action="/auth/signout" method="post"><button className="button button-outline auth-submit" type="submit">Log out</button></form>
       </section>
       <small className="auth-footer">© 2026 Everything Campus · Built for student life</small>
