@@ -1,68 +1,59 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookOpen, Camera, CheckCircle2, ChevronRight, Clock3, GraduationCap, MapPin, Package, Palette, Search, ShieldCheck, ShoppingBag, Sparkles, Star, Wallet, Zap } from "lucide-react";
+import { ArrowRight, BookOpen, Bell, BriefcaseBusiness, Car, GraduationCap, Heart, Home as HomeIcon, Laptop, MapPin, Menu, MoreHorizontal, Palette, Plus, Search, ShieldCheck, ShoppingCart, Utensils, Wrench, UserRound, Grid2X2, Store } from "lucide-react";
 
 const categories = [
-  { icon: ShoppingBag, name: "Pickup & delivery", detail: "Food, parcels and shopping", tone: "mint" },
-  { icon: BookOpen, name: "Academic support", detail: "Tutoring, typing and notes", tone: "blue" },
-  { icon: Palette, name: "Creative services", detail: "Design, photo and video", tone: "peach" },
-  { icon: Zap, name: "Everyday help", detail: "Laundry, printing and more", tone: "lavender" },
+  { icon: ShoppingCart, name: "Products & Supplies", tone: "mint" },
+  { icon: Laptop, name: "Tech & Gadgets", tone: "blue" },
+  { icon: BookOpen, name: "Academic Services", tone: "yellow" },
+  { icon: Wrench, name: "Repairs & Maintenance", tone: "lavender" },
+  { icon: HomeIcon, name: "Accommodation & Housing", tone: "peach" },
+  { icon: Car, name: "Transport & Travel", tone: "blue" },
+  { icon: Palette, name: "Design & Creative", tone: "yellow" },
+  { icon: Heart, name: "Health & Wellness", tone: "pink" },
+  { icon: Utensils, name: "Food & Delivery", tone: "peach" },
+  { icon: MoreHorizontal, name: "Other services", tone: "mint" },
 ];
-
-const tasks = [
-  { category: "PICKUP & DELIVERY", title: "Help me pick up a package at the gate", campus: "University of Port Harcourt", budget: "₦1,500", time: "Posted 12 min ago", initials: "AO", color: "green" },
-  { category: "CREATIVE SERVICES", title: "Need a clean flyer for my department event", campus: "Rivers State University", budget: "₦5,000", time: "Posted 35 min ago", initials: "CN", color: "purple" },
-  { category: "ACADEMIC SUPPORT", title: "Looking for a 200-level maths tutor", campus: "University of Port Harcourt", budget: "₦3,000", time: "Posted 1 hr ago", initials: "IK", color: "orange" },
+const listings = [
+  { type: "For sale", title: "Textbooks (100 Level)", price: "₦5,000", campus: "UNIPORT", image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85" },
+  { type: "Service", title: "Laptop repairs", price: "From ₦3,000", campus: "RSU", image: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=900&q=85" },
+  { type: "Delivery", title: "Food and grocery runs", price: "From ₦1,000", campus: "UNIPORT", image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" },
+  { type: "Service", title: "Printing & photocopy", price: "₦50 / page", campus: "FUTO", image: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85" },
 ];
 
 export default function Home() {
-  return (
-    <main>
-      <div className="announcement"><Sparkles size={14}/> A better way to get things done on campus <span>Discover the marketplace <ArrowUpRight size={13}/></span></div>
-      <header className="site-header">
-        <Link href="/" className="brand"><span className="brand-mark"><GraduationCap size={22}/></span><span>everything<span className="brand-accent">campus</span></span></Link>
-        <nav className="desktop-nav"><a href="#how-it-works">How it works</a><a href="#categories">Explore services</a><a href="#opportunities">Find opportunities</a></nav>
-        <div className="header-actions"><Link className="login-link" href="/login">Log in</Link><Link className="button button-dark button-small" href="/register">Join the campus <ArrowRight size={15}/></Link></div>
-      </header>
-
-      <section className="hero">
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="live-dot"/> MADE FOR STUDENT LIFE</div>
-          <h1>Your campus.<br/><span>Everything</span> you need.</h1>
-          <p className="hero-description">The student-powered marketplace to get things done, offer your skills and earn money — all within your campus community.</p>
-          <div className="hero-actions"><Link href="/register" className="button button-primary">Get started for free <ArrowRight size={17}/></Link><a href="#how-it-works" className="watch-link">See how it works <span><ChevronRight size={15}/></span></a></div>
-          <div className="social-proof"><div className="avatar-stack"><i>O</i><i>A</i><i>M</i><i>+</i></div><div><div className="stars"><Star/><Star/><Star/><Star/><Star/></div><small>Built around the people who make campus life happen.</small></div></div>
-        </div>
-        <div className="hero-visual">
-          <div className="visual-orbit orbit-one"/><div className="visual-orbit orbit-two"/>
-          <div className="hero-card main-task-card">
-            <div className="card-top"><span className="status-pill"><span/> OPEN REQUEST</span><span className="more-dots">•••</span></div>
-            <div className="task-illustration"><div className="illustration-circle"><Package size={43}/></div><span className="sparkle s1">✳</span><span className="sparkle s2">✦</span></div>
-            <p className="mini-label">QUICK ERRAND</p><h3>Pick up my lunch, please!</h3><p className="muted"><MapPin size={13}/> UNIPORT · Choba campus</p>
-            <div className="task-card-footer"><div><small>YOUR EARNING</small><strong>₦1,200</strong></div><span className="round-arrow"><ArrowUpRight size={18}/></span></div>
-          </div>
-          <div className="floating-note note-top"><span className="note-icon green-note"><CheckCircle2 size={17}/></span><div><strong>Task completed!</strong><small>Payment released</small></div></div>
-          <div className="floating-note note-bottom"><span className="note-icon purple-note"><Wallet size={17}/></span><div><strong>Earn on your time</strong><small>Your skills have value</small></div></div>
-          <div className="hero-sticker">CAMPUS<br/>CONNECTED <span>✳</span></div>
-        </div>
-      </section>
-
-      <section className="trust-strip"><div><ShieldCheck size={18}/> Student-focused community</div><span/><div><MapPin size={18}/> Campus-based discovery</div><span/><div><Wallet size={18}/> Earn from your skills</div><span/><div><Zap size={18}/> Simple and convenient</div></section>
-
-      <section className="section categories-section" id="categories">
-        <div className="section-heading"><div><div className="eyebrow">ONE CAMPUS, MANY POSSIBILITIES</div><h2>Whatever you need,<br/><span>there's a student for that.</span></h2></div><Link href="/explore" className="text-link">Explore everything <ArrowUpRight size={16}/></Link></div>
-        <div className="category-grid">{categories.map(({icon:Icon,name,detail,tone})=><Link href="/explore" className="category-card" key={name}><div className={"category-icon "+tone}><Icon size={22}/></div><h3>{name}</h3><p>{detail}</p><span className="category-arrow"><ArrowUpRight size={17}/></span></Link>)}</div>
-      </section>
-
-      <section className="opportunities-section" id="opportunities">
-        <div className="section-heading"><div><div className="eyebrow">OPPORTUNITIES AROUND YOU</div><h2>Small tasks. Real earnings.</h2><p className="section-subtitle">Find something you can help with, or post what you need done.</p></div><Link href="/explore" className="button button-outline">Browse opportunities <ArrowRight size={16}/></Link></div>
-        <div className="task-list">{tasks.map((task)=><article className="task-row" key={task.title}><div className={"task-avatar "+task.color}>{task.initials}</div><div className="task-info"><span className="mini-label">{task.category}</span><h3>{task.title}</h3><p><MapPin size={13}/>{task.campus}<span className="dot-separator">·</span><Clock3 size={13}/>{task.time}</p></div><div className="task-budget"><small>OFFERED BUDGET</small><strong>{task.budget}</strong></div><Link href="/register" className="task-open"><ArrowUpRight size={18}/></Link></article>)}</div>
-        <p className="demo-note">Sample opportunities shown for illustration. Live listings appear after launch.</p>
-      </section>
-
-      <section className="how-section" id="how-it-works"><div className="how-intro"><div className="eyebrow">CAMPUS LIFE, MADE EASIER</div><h2>One account.<br/><span>Two ways to win.</span></h2><p>Need a hand? Find someone nearby. Have a skill or free time? Turn it into an opportunity. You can do both.</p><Link href="/register" className="button button-primary">Be part of it <ArrowRight size={16}/></Link></div><div className="steps"><div className="step"><span>01</span><div><h3>Join your campus</h3><p>Create an account and verify that you're a student at your institution.</p></div><GraduationCap/></div><div className="step"><span>02</span><div><h3>Ask or offer</h3><p>Post an errand, discover a service, or list a skill you want to earn from.</p></div><Search/></div><div className="step"><span>03</span><div><h3>Get it done. Get paid.</h3><p>Agree on the price, follow progress and complete the task with confidence.</p></div><Wallet/></div></div></section>
-
-      <section className="cta-section"><div className="cta-decoration">✳</div><div className="eyebrow">YOUR CAMPUS IS FULL OF POSSIBILITIES</div><h2>Make campus work<br/>better for everyone.</h2><p>Be among the first students to experience a more connected campus community.</p><Link href="/register" className="button button-white">Join Everything Campus <ArrowRight size={17}/></Link><small>Free to join · Made for tertiary students</small></section>
-      <footer className="footer"><Link href="/" className="brand"><span className="brand-mark"><GraduationCap size={20}/></span><span>everything<span className="brand-accent">campus</span></span></Link><p>Your campus. Everything you need.</p><div className="footer-links"><a href="#how-it-works">How it works</a><a href="#categories">Explore</a><Link href="/safety">Safety</Link><Link href="/help">Help</Link><Link href="/contact">Contact</Link></div><small>© {new Date().getFullYear()} Everything Campus. Built for student life.</small></footer>
-    </main>
-  );
+  return <main className="ec-home">
+    <header className="ec-header">
+      <Link href="/" className="ec-brand"><span className="ec-brand-mark"><GraduationCap size={27}/></span><span>Everything<br/>Campus</span></Link>
+      <nav className="ec-nav"><a className="active" href="#">Home</a><Link href="/explore">Marketplace</Link><a href="#categories">Services</a><a href="#earn">Earn</a><a href="#about">About</a><Link href="/help">FAQs</Link></nav>
+      <div className="ec-header-actions"><Link href="/login" className="ec-login">Login</Link><Link href="/register" className="ec-signup">Sign Up</Link><button className="ec-menu" aria-label="Open menu"><Menu size={23}/></button></div>
+    </header>
+    <section className="ec-hero">
+      <div className="ec-hero-photo" role="img" aria-label="University students spending time together on campus"/>
+      <div className="ec-hero-content">
+        <span className="ec-kicker"><GraduationCap size={15}/> Campus life. Made easier.</span>
+        <h1>Everything you need on campus, <em>in one place.</em></h1>
+        <p>Buy, sell, request and offer services, find errands, and earn within your campus community.</p>
+        <form className="ec-search" action="/explore"><Search size={20}/><input name="q" placeholder="Search for errands, services or products..." aria-label="Search marketplace"/><button type="submit">Search</button></form>
+        <div className="ec-popular"><strong>Popular:</strong><Link href="/explore">Printing</Link><Link href="/explore">Food delivery</Link><Link href="/explore">Assignment help</Link><Link href="/explore">Phone repair</Link></div>
+      </div><div className="ec-hero-note">Study · Connect · Thrive <span/></div>
+    </section>
+    <section className="ec-benefits" aria-label="Marketplace benefits">
+      <div><Store/><span><strong>Campus marketplace</strong><small>Buy & sell easily</small></span></div><i/>
+      <div><BriefcaseBusiness/><span><strong>Errands & services</strong><small>Get things done</small></span></div><i/>
+      <div><GraduationCap/><span><strong>Earn on campus</strong><small>Offer your skills</small></span></div><i/>
+      <div><ShieldCheck/><span><strong>Student community</strong><small>Built around campus life</small></span></div>
+    </section>
+    <section className="ec-section ec-categories" id="categories">
+      <div className="ec-section-intro"><span className="ec-overline">EXPLORE CATEGORIES</span><h2>Discover what<br/>you need.</h2><p>From study essentials to everyday services, find it all on Everything Campus.</p><Link href="/explore" className="ec-dark-button">Browse all categories <ArrowRight size={16}/></Link></div>
+      <div className="ec-category-grid">{categories.map(({icon:Icon,name,tone})=><Link href="/explore" className={"ec-category "+tone} key={name}><Icon size={29}/><strong>{name}</strong></Link>)}</div>
+    </section>
+    <section className="ec-section ec-listings">
+      <div className="ec-listing-heading"><div><span className="ec-overline">TRENDING ON CAMPUS</span><h2>Popular listings</h2></div><Link href="/explore">View all listings <ArrowRight size={16}/></Link></div>
+      <div className="ec-listing-grid">{listings.map(item=><Link href="/explore" className="ec-listing-card" key={item.title}><div className="ec-listing-image" style={{backgroundImage:`url("${item.image}")`}}><span>{item.type}</span></div><div className="ec-listing-details"><strong>{item.title}</strong><b>{item.price}</b><small><MapPin size={13}/>{item.campus}</small></div></Link>)}</div>
+      <p className="ec-demo-note">Preview listings shown for illustration. Live campus listings will appear here.</p>
+    </section>
+    <section className="ec-community" id="earn"><div className="ec-community-copy"><span className="ec-overline">YOUR CAMPUS. YOUR COMMUNITY.</span><h2>Join a growing<br/>campus community.</h2><p>Post requests, offer services, find opportunities and be part of something bigger.</p><Link href="/register" className="ec-dark-button">Create free account <ArrowRight size={16}/></Link></div><div className="ec-community-points"><span><strong>✦</strong>Student-powered</span><span><strong>↗</strong>Earn on your time</span><span><strong>✓</strong>Campus-focused</span></div><div className="ec-community-photo" role="img" aria-label="Student using a phone on campus"/></section>
+    <footer className="ec-footer" id="about"><div className="ec-footer-top"><div><Link href="/" className="ec-brand ec-footer-brand"><span className="ec-brand-mark"><GraduationCap size={27}/></span><span>Everything<br/>Campus</span></Link><p>Campus life. Made easier.</p></div><div><strong>Quick links</strong><Link href="/">Home</Link><Link href="/explore">Marketplace</Link><a href="#categories">Services</a><a href="#earn">Earn</a></div><div><strong>About</strong><a href="#about">About us</a><Link href="/help">FAQs</Link><Link href="/safety">Safety</Link><Link href="/contact">Contact</Link></div><div><strong>Get started</strong><Link href="/register">Create an account</Link><Link href="/login">Log in</Link><Link href="/help">Help centre</Link></div></div><div className="ec-footer-bottom"><span>© {new Date().getFullYear()} Everything Campus. All rights reserved.</span><span>Built for African campuses.</span></div></footer>
+    <nav className="ec-bottom-nav" aria-label="Mobile navigation"><Link className="selected" href="/"><HomeIcon/><span>Home</span></Link><Link href="/explore"><Grid2X2/><span>Explore</span></Link><Link className="ec-post" href="/register"><Plus/><span>Post</span></Link><Link href="/login"><Bell/><span>Alerts</span></Link><Link href="/login"><UserRound/><span>Account</span></Link></nav>
+  </main>;
 }
