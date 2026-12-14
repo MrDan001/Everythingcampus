@@ -272,3 +272,58 @@
  .explore-page .ec-footer-bottom{font-size:9px;gap:12px;line-height:1.4}
  .explore-page .ec-footer-bottom span:last-child{text-align:right}
 }
+
+
+/* Explore page header aligned with the main Everything Campus identity */
+.explore-page{background:#fbf8f0;color:#14291d;font-family:'DM Sans',sans-serif}
+.explore-header{height:78px;max-width:1440px;margin:0 auto;padding:0 5.2%;display:flex;align-items:center;justify-content:space-between;background:#fbf8f0;border-bottom:1px solid #e9e8dc;gap:28px}
+.explore-header .ec-brand{display:flex;align-items:center;gap:10px;flex-shrink:0;font-family:Georgia,serif;font-size:21px;font-weight:700;line-height:.9;letter-spacing:-.6px;color:#101b16}
+.explore-header .ec-brand-mark{width:42px;height:42px;display:grid;place-items:center;color:#064b2d;background:transparent;font-size:28px}
+.explore-header .ec-cap-mark{font-family:Arial,sans-serif;font-size:0}
+.explore-header .ec-cap-mark:before{content:"";display:block;width:29px;height:19px;border:3px solid #064b2d;border-radius:50% 50% 5px 5px;transform:perspective(20px) rotateX(10deg)}
+.explore-desktop-nav{display:flex;align-items:center;gap:clamp(18px,2.5vw,34px);margin-left:auto;margin-right:auto}
+.explore-desktop-nav a{font-size:12px;font-weight:700;color:#445348;padding:30px 0;position:relative;white-space:nowrap}
+.explore-desktop-nav a:hover,.explore-desktop-nav a.active{color:#064b2d}
+.explore-desktop-nav a.active:after{content:"";position:absolute;left:0;right:0;bottom:18px;height:2px;border-radius:2px;background:#8da94c}
+.explore-header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.explore-login,.explore-join{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #064b2d;border-radius:30px;padding:10px 19px;font-size:11px;font-weight:800;white-space:nowrap}
+.explore-login{color:#064b2d;background:transparent}
+.explore-join{background:#064b2d;color:#fff}
+.explore-header .ec-menu{display:none}
+.explore-intro{width:100%;max-width:1240px;padding:72px 42px 45px}
+.explore-intro .eyebrow{letter-spacing:1.3px;font-size:10px;color:#467454;font-weight:800}
+.explore-intro h1{font:700 clamp(48px,5.2vw,72px)/1.02 Georgia,serif;letter-spacing:-2.7px;color:#103d29;margin:17px 0}
+.explore-intro h1 span{color:#4d773d}
+.explore-intro>p{font-size:15px;line-height:1.7;color:#647166;max-width:570px}
+.search-placeholder{height:58px;max-width:650px;border:1px solid #e6e7dc;border-radius:32px;padding:0 20px;box-shadow:0 8px 25px rgba(27,49,33,.05);font-size:13px}
+.campus-filter{font-size:11px;margin-top:19px}
+.explore-grid{width:100%;max-width:1240px;padding:25px 42px 60px;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.explore-card{padding:27px;border-radius:17px;background:#fffefa;border-color:#e8e9df;box-shadow:0 7px 22px rgba(35,53,39,.035)}
+.explore-card h3{font-size:16px}
+.explore-card p{font-size:12px;min-height:40px}
+.explore-card b{font-size:11px}
+.explore-callout{width:calc(100% - 84px);max-width:1156px;margin:0 auto 70px;border-radius:18px;padding:30px 34px;background:#e9f0df}
+.explore-callout strong{font:700 20px Georgia,serif;color:#153f2b}
+.explore-callout p{font-size:13px}
+@media(max-width:900px){
+ .explore-header{padding:0 25px}
+ .explore-desktop-nav{gap:16px}
+ .explore-desktop-nav a{font-size:11px}
+ .explore-header-actions{gap:8px}
+ .explore-login,.explore-join{padding:9px 13px}
+ .explore-intro{padding:58px 28px 35px}
+ .explore-grid{padding:20px 28px 50px}
+ .explore-callout{width:calc(100% - 56px)}
+}
+@media(max-width:650px){
+ .explore-header{height:70px;padding:0 18px}
+ .explore-header .ec-brand{font-size:21px}
+ .explore-header .ec-brand-mark{width:39px;height:39px}
+ .explore-desktop-nav,.explore-login,.explore-join{display:none}
+ .explore-header .ec-menu{display:grid;place-items:center;border:0;background:#fffdf8;color:#064b2d;height:48px;width:48px;border-radius:15px;box-shadow:0 3px 12px #243b2c12}
+ .explore-intro{padding:40px 20px 25px}
+ .explore-intro h1{font-size:clamp(40px,11vw,52px);letter-spacing:-1.8px}
+ .explore-intro>p{font-size:12px}
+ .explore-grid{padding:15px 18px 45px;grid-template-columns:1fr 1fr;gap:9px}
+ .explore-callout{width:auto;margin:0 18px 45px;padding:18px;gap:12px;align-items:flex-start;flex-direction:column}
+}
